@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manifest</title>
+<meta name="description" content="Ein tägliches Ritual, das dich auf dein Ziel ausrichtet: klären, fühlen, danken, handeln.">
+<meta name="theme-color" content="#110f1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Manifest">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="pickImages" accept="image/*" multiple hidden>
+<input type="file" id="pickBackup" accept="application/json,.json" hidden>
+<noscript>Diese App braucht JavaScript.</noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
